@@ -1,4 +1,4 @@
-# Where your Java comes from: upstream, builds and version numbers
+# Java: upstream, builds and version numbers untangeled
 
 
 "We run Java 21" says surprisingly little. It doesn't tell you whose build you run, who fixes it, how quickly fixes reach you, or under which licence. Those answers depend on a layer most teams never look at: the JDK distribution. This post explains how Java gets from source code to the binary in your container, and how to read the version number that comes out the other end.
