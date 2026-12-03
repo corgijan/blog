@@ -1,12 +1,13 @@
 ---
 layout: post
-title: Java: upstream, builds and version numbers untangeled
-subtitle: 
+title: "Java: upstream, builds and version numbers untangled"
 cover-img: https://images.unsplash.com/photo-1549973890-38d08b229439?q=80&w=972&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
 thumbnail-img: https://images.unsplash.com/photo-1549973890-38d08b229439?q=80&w=972&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
 tags: [java, cybersec]
 author: Jan Vaorin
 ---
+
+
 # Java: upstream, builds and version numbers untangeled
 
 
